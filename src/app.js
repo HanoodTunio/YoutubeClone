@@ -21,4 +21,12 @@ app.use(express.urlencoded({
 app.use(express.static('public'));
 app.use(cookieParser());
 
+// Importing routes
+const userRoutes = require('./routes/user.route.js');
+
+
+
+// Routes declaration
+app.use('/api/v1/users', userRoutes);
+
 module.exports = app;
